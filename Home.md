@@ -1,1 +1,1 @@
-Welcome to the mnestix-proxy wiki!
+Init page for Mnestix Proxy
